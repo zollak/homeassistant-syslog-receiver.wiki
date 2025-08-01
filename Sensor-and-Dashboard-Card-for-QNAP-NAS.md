@@ -39,8 +39,7 @@ Each entry in the UI may look like:
 🟧Warn [s3] Aug 01 10:14:46 admin @10.10.10.10: [Notification] System failed to send a test email...
 ```
 
-![Syslog Dashboard Screenshot](images/NAS-Syslog-Alerts.jpeg)
-
+<img src="images/NAS-Syslog-Alerts.jpeg" alt="Syslog Alerts" style="width:400px;">
 
 **Severity Icon Key:**
 
